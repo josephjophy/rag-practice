@@ -1,0 +1,9 @@
+RAG stands for Retrieval-Augmented Generation.
+
+Embeddings are numerical representations of text.
+
+Vector databases store embeddings for similarity search.
+
+FAISS is a library used for fast vector search.
+
+Chunking means splitting large text into smaller sections.
