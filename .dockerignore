@@ -1,0 +1,11 @@
+.git
+.gitignore
+.venv
+.venv313
+.hf-cache
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+data/index.faiss
+data/chunks.pkl
